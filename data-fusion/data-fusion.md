@@ -25,3 +25,4 @@ The combination of multiple remote sensing data sources can provide invaluable i
  - [Land Surface Temperature with S3 SLSTR and OLCI](/sentinel-3/land_surface_temperature)
  - [Visualising floods using Sentinel-1 overlaid on Sentinel-2 imagery](/data-fusion/s1_flooding_visualisation/)
  - [Agricultural growth stage from three Sentinel-2 quarterly mosaics](/sentinel-2/agriculture_growth_stage)
+ - [Thermal Sharpening of CLMS Land Surface Temperature with Landsat](/data-fusion/clms_lst_sharpening_with_landsat)
