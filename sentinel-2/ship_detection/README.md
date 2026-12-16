@@ -53,7 +53,7 @@ not measure or filter them by cluster size - that kind of spatial analysis is a 
 Fishing vessels (tuna purse seiners) working SE of Lampedusa (Strait of Sicily) during the
 bluefin season; vessels flagged red with `MODE = 1`. Acquired 2026-06-02.
 
-![Ships highlighted in the Strait of Sicily](fig/fig1.png)
+![Ships highlighted in the Strait of Sicily](fig/fig1.jpg)
 
 ## References
 

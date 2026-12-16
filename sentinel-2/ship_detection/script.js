@@ -17,8 +17,8 @@ const WATER_MAX = 0.06;   // reflectance mapped to white for water bands (raise 
 const GAMMA     = 0.6;    // <1 brightens wakes/slicks
 const STRETCH   = 1.0;    // overall gain
 
-const SHIP_T_NIR  = 0.045; // B08 threshold (hull bright in NIR vs dark water)
-const SHIP_T_SWIR = 0.020; // B11/B12 threshold (water ~0 in SWIR)
+const SHIP_T_NIR  = 0.065; // B08 threshold (hull bright in NIR vs dark water)
+const SHIP_T_SWIR = 0.050; // B11/B12 threshold (water ~0 in SWIR)
 
 function setup() {
   return { input: ["B02","B03","B04","B08","B11","B12","dataMask"], output: { bands: 3 } };
