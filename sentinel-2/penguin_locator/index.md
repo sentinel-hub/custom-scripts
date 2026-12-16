@@ -8,7 +8,7 @@ nav_exclude: true
 examples:
 - zoom: '13'
   lat: '-73.33561'
-  lng: '-169.67045'
+  lng: '169.67045'
   datasetId: S2L2A
   fromTime: '2024-09-28T00:00:00.000Z'
   toTime: '2024-09-28T23:59:59.999Z'
@@ -16,7 +16,6 @@ examples:
   - CDSE
   evalscripturl: https://raw.githubusercontent.com/sentinel-hub/customScripts/master/sentinel-2/penguin_locator/script.js
 ---
-
 
 ## General description of the script
 
